@@ -1,0 +1,429 @@
+<!DOCTYPE html>
+<html lang="en">    
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        body {
+            background: linear-gradient(135deg, #020617, #0f172a);
+            color: #fff;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            padding: 25px;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 920px;
+            background: #1e293b;
+            padding: 40px;
+            border-radius: 18px;
+            border: 1px solid rgba(255, 255, 255, .08);
+            box-shadow: 0 20px 40px rgba(0, 0, 0, .35);
+        }
+
+        h1 {
+            text-align: center;
+            color: #3b82f6;
+            font-size: 2.3rem;
+            margin-bottom: 10px;
+        }
+
+        .count {
+            text-align: center;
+            color: #facc15;
+            font-size: 1.1rem;
+            font-weight: bold;
+            margin-bottom: 20px;
+        }
+
+        .description {
+            text-align: center;
+            color: #cbd5e1;
+            line-height: 1.8;
+            margin-bottom: 30px;
+        }
+
+        .info-box {
+            background: #0f172a;
+            padding: 25px;
+            border-left: 5px solid #3b82f6;
+            border-radius: 12px;
+            margin-bottom: 25px;
+        }
+
+        .info-box h2 {
+            color: #3b82f6;
+            margin-bottom: 15px;
+        }
+
+        .info-box ul {
+            list-style: none;
+        }
+
+        .info-box li {
+            padding: 12px 0;
+            color: #e2e8f0;
+            border-bottom: 1px solid rgba(255, 255, 255, .08);
+        }
+
+        .info-box li:last-child {
+            border-bottom: none;
+        }
+
+        .note {
+            background: #334155;
+            padding: 22px;
+            border-left: 5px solid #22c55e;
+            border-radius: 12px;
+            color: #f8fafc;
+            line-height: 1.8;
+        }
+
+        strong {
+            color: #3b82f6;
+        }
+
+        @media(max-width:768px) {
+
+            body {
+                padding: 15px;
+            }
+
+            .container {
+                padding: 25px;
+            }
+
+            h1 {
+                font-size: 1.9rem;
+            }
+
+            .count {
+                font-size: 1rem;
+            }
+
+            .description,
+            .info-box li,
+            .note {
+                font-size: .95rem;
+            }
+
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+
+        <h1>📦 JavaScript Arrays Fundamentals</h1>
+
+        <p class="count">📄 20 Practice Questions</p>
+
+        <p class="description">
+            This page contains JavaScript array assignment questions focused on building
+            a strong foundation in array manipulation, indexing, iteration, and commonly
+            used array methods. These exercises are designed to improve logical thinking
+            and problem-solving skills through hands-on coding.
+        </p>
+
+        <div class="info-box">
+
+            <h2>📚 What's Included?</h2>
+
+            <ul>
+                <li>✅ Array Creation & Indexing</li>
+                <li>✅ Multi-Dimensional Arrays</li>
+                <li>✅ Array Length</li>
+                <li>✅ push(), pop()</li>
+                <li>✅ shift(), unshift()</li>
+                <li>✅ splice() & slice()</li>
+                <li>✅ reverse() & sort()</li>
+                <li>✅ concat()</li>
+                <li>✅ includes() & indexOf()</li>
+                <li>✅ join()</li>
+                <li>✅ for Loop & for...of</li>
+                <li>✅ Reference Behaviour</li>
+                <li>✅ Spread Operator (...)</li>
+                <li>✅ JavaScript Array Assignment Questions</li>
+            </ul>
+
+        </div>
+
+        <div class="note">
+
+            💡 <strong>How to Use</strong><br><br>
+
+            Open your browser's <strong>Developer Console (F12 → Console)</strong>
+            to view the output of all JavaScript assignment questions.
+
+            <br><br>
+
+            🚀 These assignments strengthen your understanding of JavaScript arrays,
+            built-in methods, and real-world problem-solving techniques.
+
+        </div>
+
+    </div>
+    <script>
+        // # 📑JavaScript Beginner Practice Questions (Phase -2 ) Sheet - 2
+        // Create an array of 5 favorite movies and print all values.
+        let favoMovies = ["Tarzan", "Krish", "Hera Pheri", "Dhamal", "Avengers Infinity War"];
+        console.log(favoMovies[0]);
+        console.log(favoMovies[1]);
+        console.log(favoMovies[2]);
+        console.log(favoMovies[3]);
+        console.log(favoMovies[4]);
+
+        // Create an array containing numbers, strings, boolean, and another array. Print only the nested array value.
+        let data = [10, "Ravsaheb", true, [1, 2, 3]];
+        console.log(data[3][0]);
+        console.log(data[3][1]);
+        console.log(data[3][2]);
+
+        // # 2. Indexing in Array
+        // Print the first and last element of an array.
+        console.log(favoMovies[0]);
+        console.log(favoMovies[favoMovies.length - 1]);
+
+        // Swap the second and second-last element using indexing.
+        let temp = favoMovies[1];
+        favoMovies[1] = favoMovies[favoMovies.length - 1];
+        favoMovies[favoMovies.length - 1] = temp;
+        console.log(favoMovies);
+
+        // # 3. Multi-Dimensional Arrays
+        // Create a 2D array and print all first elements of inner arrays.
+        let toPointer = [1, 2, [3, 4], [5, 6], [7, 8]];
+        console.log(toPointer[2][0]);
+        console.log(toPointer[3][0]);
+        console.log(toPointer[4][0]);
+
+        // Find the sum of all diagonal elements in a 3x3 matrix.
+        let diagonal = [
+            [1, 2, 3],
+            [4, 5, 6],
+            [7, 8, 9],
+        ];
+        let sum = 0;
+        for (let i = 0; i < diagonal.length; i++) {
+            sum += diagonal[i][i];
+        }
+        console.log(sum);
+
+        // # 4. length
+        // Find total elements in an array without counting manually.
+        console.log(favoMovies.length);
+
+        // Create a function that checks whether array length is even or odd.
+        function check(arr) {
+            if (arr.length % 2 === 0) return "Even";
+            return "Odd";
+        }
+        console.log(check(favoMovies));
+
+        // # 5. push()
+        // Add 3 new elements at the end of array.
+        let arr = [1, 2, 3, 4, 5];
+        arr.push(6, 7, 8);
+        console.log(arr);
+
+        // Add elements dynamically inside loop from another array.
+        let copy = [];
+        for (let i = 0; i < arr.length; i++) {
+            copy.push(arr[i]);
+        }
+        console.log(copy);
+
+        // # 6. pop()
+        // Remove last element and print removed value.
+        arr.pop()
+
+        // Keep removing elements until array becomes empty.
+        while (arr.length > 0) {
+            arr.pop()
+        }
+        console.log(arr);
+
+        // # 7. unshift()
+        // Add one username at beginning of array.
+        let array = [1, 2, 3, 4, 5];
+        array.unshift("Rahul");
+
+        // Insert multiple elements at beginning without replacing existing ones.
+        array.unshift("Raju", "Shyam", "Baburao");
+
+        // # 8. shift()
+        // Remove first element from array.
+        array.shift();
+
+        // Remove first element repeatedly until only 2 elements remain.
+        while (array.length > 2) {
+            array.shift();
+        }
+        console.log(array);
+
+        // # 9. splice()
+        // Remove 2 elements from middle of array.
+        let arr1 = [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+        arr1.splice(4, 2)
+        console.log(arr1);
+
+
+        // Replace 3 middle elements with 5 new values.
+        arr1.splice(3, 3, 10, 20, 30, 40, 50);
+        // console.log(arr1);
+
+        // # 10. reverse()
+        // Reverse an array using method.
+        arr1.reverse();
+
+        // Reverse only first half of array.
+        let arr2 = [1, 2, 3, 4, 5, 6, 7, 8, 9];
+        let half = Math.floor(arr2.length / 2);
+        for (let i = 0; i < Math.floor(half / 2); i++) {
+            let temp = arr2[i];
+            arr2[i] = arr2[half - 1 - i];
+            arr2[half - 1 - i] = temp;
+        }
+        console.log(arr2);
+
+        // # 11. sort()
+        // Sort numbers in ascending order.
+        let numArray = [4, 7, 2, 1, 8, 9, 5, 6, 3];
+        let a = numArray.sort();
+
+        // Sort array so even numbers come first and odd later.
+        let sortEvenOdd = numArray.sort((a, b) => {
+            return (a % 2) - (b % 2);
+        });
+        console.log(sortEvenOdd);
+
+        // # 12. slice()
+        // Extract first 4 elements into new array.
+        let extract = numArray.slice(0, 4);
+        console.log(extract);
+
+        // Create a copy excluding first and last element.
+        let exclude = numArray.slice(1, numArray.length - 1);
+        console.log(exclude);
+
+        // # 13. concat()
+        // Merge two arrays.
+        let first = [1, 2, 3, 4, 5];
+        let second = [6, 7, 8, 9, 10, 1, 6, 3, 8, 6, 2, 9, 0, 1, 5, 4, 7];
+        let third = first.concat(second);
+
+        // Merge 3 arrays and remove duplicate values.
+        let fourth = [100, 200, 300, 400, 500];
+        let combine = first.concat(second, fourth);
+        let freshArray = [];
+        for (let i = 0; i < combine.length; i++) {
+            if (!freshArray.includes(combine[i])) {
+                freshArray.push(combine[i]);
+            }
+        }
+        console.log(freshArray);
+
+        // # 14. includes()
+        // Check whether `"apple"` exists in array.
+        let froots = ["apple", "mango", "orange", "banana"];
+        console.log(froots.includes("apple"));
+
+        // Check if all elements of one array exist inside another.
+        let arr4 = [1, 2, 3, 4, 5];
+        let arr5 = [2, 3, 5];
+        let allExist = true;
+        for (let i = 0; i < arr5.length; i++) {
+            if (!arr4.includes(arr5[i])) {
+                allExist = false;
+                break;
+            }
+        }
+        console.log(allExist);
+
+        // # 15. indexOf()
+        // Find index of `"Rahul"` in array.
+        let students = ["Raju", "Shyam", "Rahul", "Ram"];
+        let index = students.indexOf("Rahul");
+        console.log(index);
+
+        // Find all positions of repeated number `5`.
+        let repeted = [2, 5, 6, 3, 5, 9, 5, 0, 2, 5];
+        for (let i = 0; i < repeted.length; i++) {
+            if (repeted[i] === 5) {
+                console.log(i);
+            }
+        }
+
+        // # 16. join()
+        // Convert array into comma separated string.
+        let str = froots.join(", ");
+        console.log(str);
+
+        // Convert array into sentence format.
+        let sentence = students.join(" ")
+        console.log(sentence);
+
+        // # 17. for loop
+        // Print all array elements using loop.
+        for (let i = 0; i < students.length; i++) {
+            console.log(students[i]);
+        }
+
+        // Print elements at only even indexes.
+        for (let i = 0; i < first.length; i += 2) {
+            console.log(first[i]);
+        }
+
+        // # 18. for...of
+        // Print all values using `for...of`.
+        for (let value of froots) {
+            console.log(value);
+        }
+
+        // Count vowels from array of characters.
+        let chars = ["a", "b", "e", "k", "i", "o", "u", "z"];
+        let count = 0;
+        for (let value of chars) {
+            if (/["aeiou"]/.test(value)) {
+                count++;
+            }
+        }
+        console.log(count);
+
+        // # 19. Reference Behaviour of Array
+        // Assign one array to another variable and modify second one.
+        let one = [1, 2, 3, 4, 5];
+        let two = one;
+        two.push(7);
+        console.log(one);
+
+        // Create true copy so original array does not change.
+        let three = [...one];
+        three.push(8);
+        console.log(one);
+
+        // # 20. Spread Operator
+        // Copy array into new array.
+        let newArray = [...one];
+
+
+        // Merge arrays and add extra values in between.
+        let merge = [...one, 100, 200, ...two];
+        console.log(merge);
+
+    </script>
+</body>
+
+</html>
